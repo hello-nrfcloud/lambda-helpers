@@ -35,7 +35,7 @@
     "@bifravst/eslint-config-typescript": "9.0.4",
     "@bifravst/prettier-config": "2.0.9",
     "@commitlint/config-conventional": "21.3.0",
-    "@swc/core": "1.16.31",
+    "@swc/core": "1.16.32",
     "@types/aws-lambda": "8.10.165",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.1.2",
